@@ -1,0 +1,13 @@
+{
+  "model_type": "LR_TfIdf",
+  "accuracy": 0.710781517398745,
+  "vectorizer_type": "TfidfVectorizer",
+  "classes": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "vocab_size": 10000,
+  "training_samples": 27292,
+  "test_samples": 3506
+}

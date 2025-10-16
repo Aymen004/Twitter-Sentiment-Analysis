@@ -1,0 +1,22 @@
+# Byte-compiled / cache / logs
+__pycache__/
+*.py[cod]
+*.log
+
+# Environments
+.venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Artifacts (keep artifacts folder but ignore large files by default)
+artifacts/*
+!artifacts/.gitkeep
+
+# Kaggle tokens (if used)
+kaggle.json
